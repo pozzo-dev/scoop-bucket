@@ -1,12 +1,12 @@
 {
-    "version": "0.21.3",
+    "version": "0.22.0",
     "description": "Game library for ROMs and PC games from the stores, with covers and metadata.",
     "homepage": "https://github.com/pozzo-dev/Pozzo-Launcher",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pozzo-dev/Pozzo-Launcher/releases/download/v0.21.3/PozzoLauncher-0.21.3-windows-x64.zip",
-            "hash": "431ae92602b54604df939ae072431e20705f7f135bec00af226046d79f1b940a",
+            "url": "https://github.com/pozzo-dev/Pozzo-Launcher/releases/download/v0.22.0/PozzoLauncher-0.22.0-windows-x64.zip",
+            "hash": "256f2354e891bd70b3588a66d049090912fbbb9f122d3e42b8da0ed542f82072",
             "extract_dir": "PozzoLauncher"
         }
     },
